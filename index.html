@@ -1094,7 +1094,7 @@ function buildDoc(){
    <h2>Experience</h2>
    ${CFG.jobs.slice().reverse().map(j=>`<h3>${j.company} — ${j.title}</h3><div class="meta">${j.when}</div><ul>${j.bullets.map(b=>`<li>${b}</li>`).join('')}</ul>`).join('')}
    <h2>Skills</h2>${CFG.skills.map(sk=>`<div class="skillrow"><b>${sk.h}:</b> ${sk.items}</div>`).join('')}
-   <h2>Project Dossier <span class="note">· 19 Apnamart platforms — grounded in the real code; green = the line to say, red = a resume-vs-code gap to own</span></h2>
+   <h2>Project Dossier</h2>
    ${CFG.workGroups.map(g=>`<div class="pgroup">${g.g}</div>${g.items.map(pjHTML).join('')}`).join('')}
    <h2>Nanodegree Projects <span class="note">· built under the Udacity Nanodegrees, on GitHub</span></h2>
    ${CFG.nanodegrees.map(n=>`<div class="pgroup">${n.name}</div>${CFG.labs.filter(p=>p.nd===n.name).map(pjHTML).join('')}`).join('')}
